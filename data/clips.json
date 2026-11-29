@@ -1987,5 +1987,92 @@
    "big"
   ],
   "added": "2026-11-27"
+ },
+ {
+  "id": "x1922683169142096108",
+  "ceo": "jensen",
+  "url": "https://x.com/StartupArchive_/status/1922683169142096108",
+  "title": "Jensen Huang wouldn't start a company again",
+  "take": "In this Acquired podcast clip, Jensen Huang is asked what company he would start at 30 today. His answer: \"I wouldn't do it.\"",
+  "src": "X",
+  "moods": [
+   "start",
+   "grit"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "x1939290102519267705",
+  "ceo": "jensen",
+  "url": "https://x.com/StartupArchive_/status/1939290102519267705",
+  "title": "Jensen Huang: \"I wish upon you plenty of pain and suffering\"",
+  "take": "Jensen Huang pushes back on choosing a career by passion alone, saying passion and happiness get linked too easily and something is missing.",
+  "src": "X",
+  "moods": [
+   "grit"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "x1780208077733802252",
+  "ceo": "jensen",
+  "url": "https://x.com/StartupArchive_/status/1780208077733802252",
+  "title": "Jensen Huang: we never talk about market share",
+  "take": "Jensen says his mission as NVIDIA CEO is to empower employees to do their life's work, which means avoiding commodity work and not fighting over market share.",
+  "src": "X",
+  "moods": [
+   "lead",
+   "focus"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "x1892250297394663850",
+  "ceo": "jensen",
+  "url": "https://x.com/adam_dorr/status/1892250297394663850",
+  "title": "Jensen Huang: everything that moves will be robotic",
+  "take": "From an interview with Cleo Abram, Jensen says everything that moves will be robotic someday, and that it will be soon.",
+  "src": "X",
+  "moods": [
+   "big"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "x2115831479586472005",
+  "ceo": "jensen",
+  "url": "https://x.com/PatrickBatemnn/status/2115831479586472005",
+  "title": "Jensen Huang on the first six months of NVIDIA, 1993",
+  "take": "A 1993 interview in which Jensen Huang recounts how hard the first six months of NVIDIA were.",
+  "src": "X",
+  "moods": [
+   "grit",
+   "start"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "x2122283315185279034",
+  "ceo": "elon",
+  "url": "https://x.com/AiEvolutio58513/status/2122283315185279034",
+  "title": "Elon Musk says Neuralink's Blindsight is close",
+  "take": "Elon says even someone completely blind could get sight by writing directly to the visual cortex. The first version gives low-resolution vision, with a much bigger long-term plan.",
+  "src": "X",
+  "moods": [
+   "big"
+  ],
+  "added": "2026-11-29"
+ },
+ {
+  "id": "x2123687575856775231",
+  "ceo": "elon",
+  "url": "https://x.com/AiEvolutio58513/status/2123687575856775231",
+  "title": "Elon Musk on your atoms and the centers of stars",
+  "take": "Elon explains the really big picture of your life, measured in stars, asking how many times your atoms have been at the center of a star: on average three or four times, he thinks.",
+  "src": "X",
+  "moods": [
+   "big"
+  ],
+  "added": "2026-11-29"
  }
 ]
