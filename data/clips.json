@@ -2087,5 +2087,44 @@
    "focus"
   ],
   "added": "2026-11-29"
+ },
+ {
+  "id": "y__4Vbt9Hs50",
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=__4Vbt9Hs50",
+  "title": "The Charlie Rose interview",
+  "take": "He talks about loving the work, with money as the byproduct, and why wealth is about freedom.",
+  "src": "YouTube",
+  "moods": [
+   "start",
+   "big"
+  ],
+  "added": "2026-12-01"
+ },
+ {
+  "id": "yjPJXQ3FqPLk",
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=jPJXQ3FqPLk",
+  "title": "Nightline, 1999: never borrow to invest",
+  "take": "His top advice: stay out of borrowed money, buy businesses you understand, and be willing to wait.",
+  "src": "YouTube",
+  "moods": [
+   "focus",
+   "lead"
+  ],
+  "added": "2026-12-01"
+ },
+ {
+  "id": "y2QzOIOA21_4",
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=2QzOIOA21_4",
+  "title": "Sit-down with David Rubenstein",
+  "take": "A long conversation on life, investing and the economy.",
+  "src": "YouTube",
+  "moods": [
+   "lead",
+   "big"
+  ],
+  "added": "2026-12-01"
  }
 ]
