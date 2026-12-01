@@ -215,6 +215,8 @@ function viewToday(){
   const q=QUOTES[dayN%QUOTES.length],daily=C[(dayN*7)%C.length];
   const rest=C.filter(c=>c!==daily),start=(dayN*5)%rest.length,more=[...rest.slice(start),...rest.slice(0,start)].slice(0,6);
   const wrap=h('section',{class:'view'});
+  const T=SITE&&SITE.tribute,now=new Date(),ds=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
+  if(T&&T.date===ds){const pc=C.find(c=>c.id===T.clip);wrap.append(h('div',{class:'pick',id:'tribute'},h('span',{class:'eyebrow'},T.label||'In memoriam'),h('h2',null,T.title),h('p',null,T.text),pc&&clipCard(pc)))}
   wrap.append(h('div',{class:'hero'},h('span',{class:'eyebrow'},'Quote of the day'),h('blockquote',null,'“'+q.text+'”'),h('div',{class:'who'},'— '+q.who),
     h('div',{class:'row'},h('button',{class:'btn primary',type:'button',onclick:doSurprise},'Surprise me'),h('a',{class:'btn',href:'#ceo-'+q.ceo},'More from '+ceoBy(q.ceo).name))));
   wrap.append(...extras());
