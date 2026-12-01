@@ -2089,25 +2089,25 @@
   "added": "2026-11-29"
  },
  {
-  "id": "y__4Vbt9Hs50",
+  "id": "x2125605931920625761",
   "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=__4Vbt9Hs50",
-  "title": "The Charlie Rose interview",
-  "take": "He talks about loving the work, with money as the byproduct, and why wealth is about freedom.",
-  "src": "YouTube",
+  "url": "https://x.com/InvestingCanons/status/2125605931920625761",
+  "title": "Why “cash is king” only works if you use it",
+  "take": "Cash isn’t king if it just sits there. Its value is in what it lets you buy at the right time.",
+  "src": "X",
   "moods": [
-   "start",
+   "focus",
    "big"
   ],
   "added": "2026-12-01"
  },
  {
-  "id": "yjPJXQ3FqPLk",
+  "id": "x2040958416299147394",
   "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=jPJXQ3FqPLk",
-  "title": "Nightline, 1999: never borrow to invest",
-  "take": "His top advice: stay out of borrowed money, buy businesses you understand, and be willing to wait.",
-  "src": "YouTube",
+  "url": "https://x.com/InvestingCanons/status/2040958416299147394",
+  "title": "Most people think about stocks the wrong way",
+  "take": "He thinks about what a company will be worth 10–20 years from now, not next week.",
+  "src": "X",
   "moods": [
    "focus",
    "lead"
@@ -2115,15 +2115,28 @@
   "added": "2026-12-01"
  },
  {
-  "id": "y2QzOIOA21_4",
+  "id": "x2103126427922989428",
   "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=2QzOIOA21_4",
-  "title": "Sit-down with David Rubenstein",
-  "take": "A long conversation on life, investing and the economy.",
-  "src": "YouTube",
+  "url": "https://x.com/InvestingCanons/status/2103126427922989428",
+  "title": "There’s always bad news. Look at what actually happens",
+  "take": "Headlines skew bad, but most of what happens in the economy is extremely good.",
+  "src": "X",
   "moods": [
-   "lead",
+   "grit",
    "big"
+  ],
+  "added": "2026-12-01"
+ },
+ {
+  "id": "x2098950204741271743",
+  "ceo": "buffett",
+  "url": "https://x.com/InvestingCanons/status/2098950204741271743",
+  "title": "On the Fed: why he wanted a 0% inflation target",
+  "take": "Tolerating 2% compounds over time, so he wished the target were zero.",
+  "src": "X",
+  "moods": [
+   "focus",
+   "lead"
   ],
   "added": "2026-12-01"
  }
