@@ -5,7 +5,7 @@ Short clips from tech CEOs and founders, by person or mood. Independent fan site
 ## Folders
 
 - `index.html`: the whole site (HTML, CSS, JavaScript). No build step.
-- `data/`: the feed the site reads. `ceos.json`, `clips.json`, `quotes.json`, `moods.json`, `site.json` (optional signup, sponsor, affiliate and analytics slots), and `sources.json` (settings for the automatic YouTube refresh). `candidates.json` is written by the refresh for you to review.
+- `data/`: the feed the site reads. `ceos.json`, `clips.json`, `quotes.json`, `moods.json`, `founder-clips.json` (posts embedded on the Founder Clips page), `site.json` (optional signup, sponsor, affiliate and analytics slots), and `sources.json` (settings for the automatic YouTube refresh). `candidates.json` is written by the refresh for you to review.
 - `photos/`: portraits. Credits and licenses are stored in `data/ceos.json` and shown on the site.
 - `icons/`, `manifest.json`, `sw.js`: make the site installable on a phone.
 - `scripts/`: `validate.mjs`, `add-clip.mjs`, `youtube-refresh.mjs`.
@@ -18,6 +18,21 @@ Short clips from tech CEOs and founders, by person or mood. Independent fan site
 2. Run `node scripts/validate.mjs`.
 3. Look at it locally: run `python3 -m http.server` in this folder and open `http://localhost:8000`. Double-clicking `index.html` will not work because the page loads its data with `fetch`.
 4. Commit and push. GitHub Pages redeploys in a minute or two.
+
+## Add a Founder Clip
+
+Founder Clips is the page where a post plays on the site. Edit `data/founder-clips.json` and add one object to the array:
+
+```json
+{
+  "url": "https://x.com/someone/status/1234567890",
+  "founder": "Ada Founder",
+  "title": "Short title",
+  "take": "One line from the post caption."
+}
+```
+
+`url` has to be the original post on `x.com` or `twitter.com`. The page embeds that post with X’s widget (`blockquote.twitter-tweet` and `platform.twitter.com/widgets.js`), so the video keeps playing from X. Write `take` from the caption. Then run `node scripts/validate.mjs`.
 
 ## Turn on the optional slots (all in `data/site.json`)
 

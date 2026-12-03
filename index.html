@@ -15,7 +15,7 @@
 <style>
 html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 
-/* Layout: sticky top bar, one view at a time (Today / People / Moods / Saved), film-frame clip cards that link out to short clips on X.
+/* Layout: sticky top bar, one view at a time (Today / People / Moods / Founder Clips / Saved). Most clip cards link out. Founder Clips embeds the original X post.
    Direction: dark cinematic, near-black with green tint, mint signal accent used for actions and tags only. */
 :root{
   --bg:#080b09;
@@ -142,6 +142,13 @@ details.credits a{color:var(--fg)}
 .sponsor a{color:var(--fg)}
 .books .clip .body{gap:6px}
 .disclose{font-size:.78rem;color:var(--muted);margin:0}
+/* Founder Clips: one column. X's player maxes out at 550px, so the column stays inside that and centers on wide screens. */
+.xfeed{max-width:588px;margin-inline:auto;width:100%}
+.xclips{display:grid;gap:18px}
+.xclip .embed{padding:0 12px 14px;min-width:0}
+.xclip blockquote.twitter-tweet{margin:0;width:100%;max-width:550px;border:0;padding:0}
+.xclip .embed iframe{max-width:100%!important}
+.lede{margin:0;color:var(--muted);max-width:68ch}
 </style>
 </head>
 <body>
@@ -152,6 +159,7 @@ details.credits a{color:var(--fg)}
       <a href="#today" data-v="today">Today</a>
       <a href="#people" data-v="people">People</a>
       <a href="#moods" data-v="moods">Moods</a>
+      <a href="#clips" data-v="clips">Clips</a>
       <a href="#saved" data-v="saved">Saved <span id="savedN" class="tc"></span></a>
     </nav>
     <button class="btn primary" id="surprise" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>Surprise me</button>
@@ -159,9 +167,10 @@ details.credits a{color:var(--fg)}
   <main id="app" tabindex="-1"></main>
 </div>
 <script>
-/* Founder Reel: loads data/*.json, renders four views, stores follows and saves on the device. */
+/* Founder Reel: loads data/*.json, renders the views, stores follows and saves on the device.
+   Founder Clips is a separate list (data/founder-clips.json) rendered with X's official embed. */
 const FRESH_DAYS=14;
-let CEOS=[],C=[],QUOTES=[],MOODS=[],SITE={};
+let CEOS=[],C=[],QUOTES=[],MOODS=[],SITE={},XCLIPS=[],founderFailed=false;
 const isHttps=u=>typeof u==='string'&&/^https:\/\//.test(u);
 const OKHOST=/^https:\/\/(www\.)?(x\.com|twitter\.com|youtube\.com|youtu\.be)\//;
 const ceoBy=id=>CEOS.find(c=>c.id===id);
@@ -253,6 +262,51 @@ function viewSaved(){
   return h('section',{class:'view'},h('div',{class:'sec-h'},h('h2',null,'Saved clips'),h('span',{class:'muted'},'Stored on this device only')),
     list.length?h('div',{class:'grid'},list.map(clipCard)):h('div',{class:'empty'},'Nothing saved yet. Tap the heart on any clip and it will show up here.'),note());
 }
+const XPOST=/^https:\/\/(www\.)?(x\.com|twitter\.com)\/[A-Za-z0-9_]+\/status\/\d+\/?$/;
+function clipEntries(){
+  const seen=new Set();
+  return (Array.isArray(XCLIPS)?XCLIPS:[]).filter(c=>{
+    if(!c||typeof c.url!=='string'||!XPOST.test(c.url))return false;
+    if(!String(c.founder||'').trim()||!String(c.title||'').trim()||!String(c.take||'').trim())return false;
+    if(seen.has(c.url))return false;
+    seen.add(c.url);return true;
+  });
+}
+function founderName(name){
+  const label=String(name).trim();
+  const p=CEOS.find(c=>c.name.toLowerCase()===label.toLowerCase());
+  return p?h('a',{href:'#ceo-'+p.id},p.name):label;
+}
+function loadTwitter(el){
+  const run=()=>{if(window.twttr&&twttr.widgets)twttr.widgets.load(el)};
+  if(window.twttr&&window.twttr.widgets){run();return}
+  if(window.twttr&&window.twttr.ready){window.twttr.ready(run);return}
+  let s=document.getElementById('twitter-wjs');
+  if(!s){
+    s=document.createElement('script');
+    s.id='twitter-wjs';s.async=true;s.charset='utf-8';s.src='https://platform.twitter.com/widgets.js';
+    document.body.appendChild(s);
+  }
+  s.addEventListener('load',run);
+}
+function viewClips(){
+  const list=clipEntries();
+  const head=h('div',null,h('div',{class:'sec-h'},h('h2',null,'Founder Clips'),!founderFailed?h('span',{class:'muted tc'},list.length+' '+(list.length===1?'clip':'clips')):null),
+    h('p',{class:'lede'},'Short lessons from founders. The video plays here, inside the original post on X, so the account that shared it stays credited.'));
+  if(founderFailed)return h('section',{class:'view xfeed'},head,h('div',{class:'empty'},'Could not load the clip list. ',h('a',{href:'#clips',onclick:ev=>{ev.preventDefault();start()}},'Try again'),'.'));
+  if(!list.length)return h('section',{class:'view xfeed'},head,h('div',{class:'empty'},'No founder clips yet.'),h('p',{class:'note'},'Independent fan site. Not affiliated with any person or company shown.'));
+  const grid=h('div',{class:'xclips'});
+  list.forEach(c=>{
+    grid.append(h('article',{class:'clip xclip'},
+      h('div',{class:'body'},
+        h('div',{class:'meta'},founderName(c.founder),h('a',{href:c.url,target:'_blank',rel:'noopener'},'Open on X')),
+        h('h3',null,c.title),h('p',null,c.take)),
+      h('div',{class:'embed'},h('blockquote',{class:'twitter-tweet','data-theme':'dark','data-dnt':'true','data-conversation':'none'},
+        h('a',{href:c.url},c.founder+' on X')))));
+  });
+  queueMicrotask(()=>loadTwitter(grid));
+  return h('section',{class:'view xfeed'},head,grid,h('p',{class:'note'},'Independent fan site. Not affiliated with any person or company shown. Each clip is the original post, embedded from X with the official player. The video stays on X and is not hosted here. Some posts may be deleted or need an account to view.'));
+}
 function credits(){return h('details',{class:'credits'},h('summary',null,'Photo credits'),h('ul',null,CEOS.map(p=>h('li',null,p.name+': ',h('a',{href:p.photoSource,target:'_blank',rel:'noopener'},'Wikimedia Commons'),' · '+(p.photoCredit===p.photoLicense?p.photoLicense:p.photoCredit+', '+p.photoLicense))),h('li',null,'Photos are cropped and resized.')))}
 function note(z){return h('div',{style:'display:grid;gap:14px'},credits(),h('p',{class:'note',style:'margin:0'},'Independent fan site. Not affiliated with any person or company shown. Clips open on X or YouTube, where the video plays. They are short excerpts, usually one to three minutes, posted by accounts like Startup Archive. Descriptions come from each post’s caption, so check the clip before you quote it. Some posts may be deleted or need an account to view.'+(z?' Zhang Yiming rarely gives interviews, so there are no clips of him speaking yet.':'')))}
 function doSurprise(){pickedClip=pickRandom(C);if(location.hash==='#today'||location.hash===''){route();}else location.hash='#today';requestAnimationFrame(()=>{const e=document.getElementById('pick');e&&e.scrollIntoView({behavior:'smooth',block:'center'})})}
@@ -262,7 +316,7 @@ document.getElementById('surprise').addEventListener('click',doSurprise);
 function route(){
   const hs=(location.hash||'#today').slice(1);let v=hs,view;
   if(hs.startsWith('ceo-')){v='people';view=viewCeo(hs.slice(4))}
-  else if(hs==='people')view=viewPeople();else if(hs==='moods')view=viewMoods();else if(hs==='saved')view=viewSaved();else{v='today';view=viewToday()}
+  else if(hs==='people')view=viewPeople();else if(hs==='moods')view=viewMoods();else if(hs==='clips'){v='clips';view=viewClips()}else if(hs==='saved')view=viewSaved();else{v='today';view=viewToday()}
   currentView=hs==='saved'?'saved':v;
   document.querySelectorAll('#nav a').forEach(a=>a.getAttribute('data-v')===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   app.replaceChildren(view);
@@ -275,7 +329,8 @@ async function start(){
   refreshBadge();
   app.replaceChildren(h('p',{class:'muted',style:'padding-top:32px'},'Loading clips…'));
   try{
-    [CEOS,QUOTES,MOODS,SITE]=await Promise.all([getJson('ceos'),getJson('quotes'),getJson('moods'),getJson('site').catch(()=>({}))]);
+    const founderP=getJson('founder-clips').then(d=>{if(!Array.isArray(d))throw new Error('founder-clips');founderFailed=false;return d}).catch(()=>{founderFailed=true;return []});
+    [CEOS,QUOTES,MOODS,SITE,XCLIPS]=await Promise.all([getJson('ceos'),getJson('quotes'),getJson('moods'),getJson('site').catch(()=>({})),founderP]);
     if(/^[a-z0-9-]{1,40}$/.test(SITE.goatcounter||'')&&!document.getElementById('gc')){const g=document.createElement('script');g.id='gc';g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://'+SITE.goatcounter+'.goatcounter.com/count');document.head.append(g)}
     const raw=await getJson('clips');const seen=new Set();
     C=raw.filter(c=>!c.hidden&&c.id&&ceoBy(c.ceo)&&typeof c.url==='string'&&OKHOST.test(c.url)&&!seen.has(c.url)&&seen.add(c.url)).map(c=>({...c,moods:(c.moods||[]).filter(m=>MOODS.some(x=>x.id===m)),who:(c.url.match(/(?:x|twitter)\.com\/([^/]+)\//)||[])[1]}));
