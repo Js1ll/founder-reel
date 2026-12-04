@@ -145,9 +145,11 @@ details.credits a{color:var(--fg)}
 /* Founder Clips: one column. X's player maxes out at 550px, so the column stays inside that and centers on wide screens. */
 .xfeed{max-width:588px;margin-inline:auto;width:100%}
 .xclips{display:grid;gap:18px}
-.xclip .embed{padding:0 12px 14px;min-width:0}
-.xclip blockquote.twitter-tweet{margin:0;width:100%;max-width:550px;border:0;padding:0}
+.xclip .embed{padding:0 12px 14px;min-width:0;min-height:88px}
+.xclip .embed .twitter-tweet,.xclip .embed .twitter-tweet-rendered{margin:0;max-width:100%!important}
 .xclip .embed iframe{max-width:100%!important}
+.embed-status,.embed-fallback{margin:0;color:var(--muted);font-size:.92rem}
+.embed-fallback a{color:var(--fg)}
 .lede{margin:0;color:var(--muted);max-width:68ch}
 </style>
 </head>
@@ -168,7 +170,7 @@ details.credits a{color:var(--fg)}
 </div>
 <script>
 /* Founder Reel: loads data/*.json, renders the views, stores follows and saves on the device.
-   Founder Clips is a separate list (data/founder-clips.json) rendered with X's official embed. */
+   Founder Clips is a separate list (data/founder-clips.json). Each post is embedded with X's player when that view is on screen. */
 const FRESH_DAYS=14;
 let CEOS=[],C=[],QUOTES=[],MOODS=[],SITE={},XCLIPS=[],founderFailed=false;
 const isHttps=u=>typeof u==='string'&&/^https:\/\//.test(u);
@@ -263,6 +265,7 @@ function viewSaved(){
     list.length?h('div',{class:'grid'},list.map(clipCard)):h('div',{class:'empty'},'Nothing saved yet. Tap the heart on any clip and it will show up here.'),note());
 }
 const XPOST=/^https:\/\/(www\.)?(x\.com|twitter\.com)\/[A-Za-z0-9_]+\/status\/\d+\/?$/;
+function statusId(url){const m=/\/status\/(\d+)/.exec(String(url||''));return m?m[1]:''}
 function clipEntries(){
   const seen=new Set();
   return (Array.isArray(XCLIPS)?XCLIPS:[]).filter(c=>{
@@ -277,17 +280,78 @@ function founderName(name){
   const p=CEOS.find(c=>c.name.toLowerCase()===label.toLowerCase());
   return p?h('a',{href:'#ceo-'+p.id},p.name):label;
 }
-function loadTwitter(el){
-  const run=()=>{if(window.twttr&&twttr.widgets)twttr.widgets.load(el)};
-  if(window.twttr&&window.twttr.widgets){run();return}
-  if(window.twttr&&window.twttr.ready){window.twttr.ready(run);return}
-  let s=document.getElementById('twitter-wjs');
-  if(!s){
-    s=document.createElement('script');
-    s.id='twitter-wjs';s.async=true;s.charset='utf-8';s.src='https://platform.twitter.com/widgets.js';
-    document.body.appendChild(s);
-  }
-  s.addEventListener('load',run);
+/* widgets.js publishes createTweet on the ready queue. Keep the status id a string: these snowflakes are larger than Number.MAX_SAFE_INTEGER. */
+let twitterP=null,clipGen=0;
+function whenTwitter(){
+  if(window.twttr&&twttr.widgets&&typeof twttr.widgets.createTweet==='function')return Promise.resolve(window.twttr);
+  if(twitterP)return twitterP;
+  twitterP=new Promise((resolve,reject)=>{
+    let settled=false,timer=0;
+    const fail=()=>{if(settled)return;settled=true;clearTimeout(timer);reject(new Error('twitter'))};
+    timer=setTimeout(fail,15000);
+    const succeed=tw=>{
+      if(settled)return;
+      const api=tw&&tw.widgets&&typeof tw.widgets.createTweet==='function'?tw:window.twttr;
+      if(!(api&&api.widgets&&typeof api.widgets.createTweet==='function'))return;
+      settled=true;clearTimeout(timer);resolve(api);
+    };
+    window.twttr=window.twttr||{};
+    if(typeof window.twttr.ready!=='function'){
+      window.twttr._e=window.twttr._e||[];
+      window.twttr.ready=fn=>{window.twttr._e.push(fn)};
+    }
+    window.twttr.ready(tw=>{succeed(tw)});
+    let s=document.getElementById('twitter-wjs');
+    if(!s){
+      s=document.createElement('script');
+      s.id='twitter-wjs';s.async=true;s.charset='utf-8';s.src='https://platform.twitter.com/widgets.js';
+      s.addEventListener('error',()=>{s.remove();fail()});
+      document.body.appendChild(s);
+    }
+  }).catch(err=>{twitterP=null;throw err});
+  return twitterP;
+}
+function showClipFallback(host,c){
+  host.replaceChildren(h('p',{class:'embed-fallback'},'The player could not be loaded. ',h('a',{href:c.url,target:'_blank',rel:'noopener'},'Watch on X')));
+}
+function mountClip(host,c,gen){
+  const id=statusId(c.url);
+  if(!id){showClipFallback(host,c);return}
+  const allow='autoplay; fullscreen; encrypted-media; picture-in-picture';
+  const watch=new MutationObserver(()=>{
+    const frame=host.querySelector('iframe');
+    if(!frame)return;
+    frame.setAttribute('allow',allow);
+    watch.disconnect();
+  });
+  watch.observe(host,{childList:true,subtree:true});
+  whenTwitter().then(tw=>{
+    if(gen!==clipGen||!host.isConnected){watch.disconnect();return}
+    const pending=host.querySelector('.embed-status');
+    if(pending)pending.remove();
+    /* cards stays unset so the video is not hidden. conversation:'none' only hides the reply thread. */
+    return tw.widgets.createTweet(id,host,{theme:'dark',dnt:true,conversation:'none',width:550});
+  }).then(el=>{
+    if(gen!==clipGen||!host.isConnected){watch.disconnect();return}
+    const frame=(el&&el.tagName==='IFRAME')?el:(el&&el.querySelector&&el.querySelector('iframe'))||host.querySelector('iframe');
+    if(!frame){watch.disconnect();showClipFallback(host,c);return}
+    frame.setAttribute('allow',allow);
+    const pending=host.querySelector('.embed-status');
+    if(pending)pending.remove();
+  }).catch(()=>{
+    watch.disconnect();
+    if(gen!==clipGen||!host.isConnected)return;
+    if(!host.querySelector('iframe'))showClipFallback(host,c);
+  });
+}
+function whenShown(el,fn){
+  let n=0;
+  const tick=()=>{
+    if(!el.isConnected){if(++n<8)queueMicrotask(tick);return}
+    if(el.getClientRects().length||n>20){fn();return}
+    n++;requestAnimationFrame(tick);
+  };
+  queueMicrotask(tick);
 }
 function viewClips(){
   const list=clipEntries();
@@ -295,16 +359,17 @@ function viewClips(){
     h('p',{class:'lede'},'Short lessons from founders. The video plays here, inside the original post on X, so the account that shared it stays credited.'));
   if(founderFailed)return h('section',{class:'view xfeed'},head,h('div',{class:'empty'},'Could not load the clip list. ',h('a',{href:'#clips',onclick:ev=>{ev.preventDefault();start()}},'Try again'),'.'));
   if(!list.length)return h('section',{class:'view xfeed'},head,h('div',{class:'empty'},'No founder clips yet.'),h('p',{class:'note'},'Independent fan site. Not affiliated with any person or company shown.'));
+  const gen=++clipGen;
   const grid=h('div',{class:'xclips'});
   list.forEach(c=>{
+    const host=h('div',{class:'embed','data-status':statusId(c.url)},h('p',{class:'embed-status','aria-live':'polite'},'Loading player…'));
     grid.append(h('article',{class:'clip xclip'},
       h('div',{class:'body'},
         h('div',{class:'meta'},founderName(c.founder),h('a',{href:c.url,target:'_blank',rel:'noopener'},'Open on X')),
         h('h3',null,c.title),h('p',null,c.take)),
-      h('div',{class:'embed'},h('blockquote',{class:'twitter-tweet','data-theme':'dark','data-dnt':'true','data-conversation':'none'},
-        h('a',{href:c.url},c.founder+' on X')))));
+      host));
+    whenShown(host,()=>mountClip(host,c,gen));
   });
-  queueMicrotask(()=>loadTwitter(grid));
   return h('section',{class:'view xfeed'},head,grid,h('p',{class:'note'},'Independent fan site. Not affiliated with any person or company shown. Each clip is the original post, embedded from X with the official player. The video stays on X and is not hosted here. Some posts may be deleted or need an account to view.'));
 }
 function credits(){return h('details',{class:'credits'},h('summary',null,'Photo credits'),h('ul',null,CEOS.map(p=>h('li',null,p.name+': ',h('a',{href:p.photoSource,target:'_blank',rel:'noopener'},'Wikimedia Commons'),' · '+(p.photoCredit===p.photoLicense?p.photoLicense:p.photoCredit+', '+p.photoLicense))),h('li',null,'Photos are cropped and resized.')))}
