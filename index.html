@@ -268,12 +268,16 @@ const XPOST=/^https:\/\/(www\.)?(x\.com|twitter\.com)\/[A-Za-z0-9_]+\/status\/\d
 function statusId(url){const m=/\/status\/(\d+)/.exec(String(url||''));return m?m[1]:''}
 function clipEntries(){
   const seen=new Set();
-  return (Array.isArray(XCLIPS)?XCLIPS:[]).filter(c=>{
+  const list=(Array.isArray(XCLIPS)?XCLIPS:[]).filter(c=>{
     if(!c||typeof c.url!=='string'||!XPOST.test(c.url))return false;
     if(!String(c.founder||'').trim()||!String(c.title||'').trim()||!String(c.take||'').trim())return false;
     if(seen.has(c.url))return false;
     seen.add(c.url);return true;
   });
+  /* Daily automation appends. Show the last file entry first and leave the JSON in append order. */
+  const newestFirst=[];
+  for(let i=list.length-1;i>=0;i--)newestFirst.push(list[i]);
+  return newestFirst;
 }
 function founderName(name){
   const label=String(name).trim();
@@ -361,15 +365,18 @@ function viewClips(){
   if(!list.length)return h('section',{class:'view xfeed'},head,h('div',{class:'empty'},'No founder clips yet.'),h('p',{class:'note'},'Independent fan site. Not affiliated with any person or company shown.'));
   const gen=++clipGen;
   const grid=h('div',{class:'xclips'});
-  list.forEach(c=>{
+  /* Slots are created and inserted in newest-first order before any embed loads, so a slower createTweet cannot move a card. */
+  const slots=list.map(c=>{
     const host=h('div',{class:'embed','data-status':statusId(c.url)},h('p',{class:'embed-status','aria-live':'polite'},'Loading player…'));
-    grid.append(h('article',{class:'clip xclip'},
+    const card=h('article',{class:'clip xclip'},
       h('div',{class:'body'},
         h('div',{class:'meta'},founderName(c.founder),h('a',{href:c.url,target:'_blank',rel:'noopener'},'Open on X')),
         h('h3',null,c.title),h('p',null,c.take)),
-      host));
-    whenShown(host,()=>mountClip(host,c,gen));
+      host);
+    return {c,host,card};
   });
+  grid.append(...slots.map(s=>s.card));
+  slots.forEach(s=>whenShown(s.host,()=>mountClip(s.host,s.c,gen)));
   return h('section',{class:'view xfeed'},head,grid,h('p',{class:'note'},'Independent fan site. Not affiliated with any person or company shown. Each clip is the original post, embedded from X with the official player. The video stays on X and is not hosted here. Some posts may be deleted or need an account to view.'));
 }
 function credits(){return h('details',{class:'credits'},h('summary',null,'Photo credits'),h('ul',null,CEOS.map(p=>h('li',null,p.name+': ',h('a',{href:p.photoSource,target:'_blank',rel:'noopener'},'Wikimedia Commons'),' · '+(p.photoCredit===p.photoLicense?p.photoLicense:p.photoCredit+', '+p.photoLicense))),h('li',null,'Photos are cropped and resized.')))}

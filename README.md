@@ -32,7 +32,7 @@ Founder Clips is the page where a post plays on the site. Edit `data/founder-cli
 }
 ```
 
-`url` has to be the original post on `x.com` or `twitter.com`. The Clips page reads the status id from that url and embeds the post with X’s player (`twttr.widgets.createTweet`) when the view is on screen, so the video plays on the site. Appending another object to the array is the only step. Write `take` from the caption. Then run `node scripts/validate.mjs`.
+`url` has to be the original post on `x.com` or `twitter.com`. The Clips page reads the status id from that url and embeds the post with X’s player (`twttr.widgets.createTweet`) when the view is on screen, so the video plays on the site. Append the object to the end of the array and leave the file in that order. The page shows the last entry first, so a new clip appears at the top. Write `take` from the caption. Then run `node scripts/validate.mjs`.
 
 ## Turn on the optional slots (all in `data/site.json`)
 
