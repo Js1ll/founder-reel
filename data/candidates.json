@@ -1,5 +1,21 @@
 [
  {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=hIvkKcDF_wg",
+  "title": "What happens when AI takes all human jobs | Daniel Kokotajlo and Lex Fridman",
+  "channel": "Lex Clips",
+  "published": "2026-12-07T13:00:12Z",
+  "minutes": 12
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=1zOb-evR1wg",
+  "title": "When will AI take white-collar jobs? | Daniel Kokotajlo and Lex Fridman",
+  "channel": "Lex Clips",
+  "published": "2026-12-06T01:00:09Z",
+  "minutes": 4
+ },
+ {
   "ceo": "jensen",
   "url": "https://www.youtube.com/watch?v=EZ9CZ0y6_KA",
   "title": "JENSEN IS BACK...NOW WHAT?",
@@ -8,68 +24,92 @@
   "minutes": 0
  },
  {
-  "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=ZZEseOhghdo",
-  "title": "Nvidia needs Jensen, but can he return?",
-  "channel": "20VC with Harry Stebbings",
-  "published": "2026-11-20T15:55:19Z",
-  "minutes": 0
+  "ceo": "sam",
+  "url": "https://www.youtube.com/watch?v=My0x4AyITVk",
+  "title": "AI Is Changing the Future of Encryption",
+  "channel": "a16z",
+  "published": "2026-12-07T15:20:06Z",
+  "minutes": 1
  },
  {
   "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=GdsoYq3skoY",
-  "title": "Huang cracks jokes as Republicans tear apart his testimony",
-  "channel": "CNN",
-  "published": "2026-12-03T01:30:13Z",
-  "minutes": 11
- },
- {
-  "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=FSUjfbO5XGg",
-  "title": "LIVE: Nvidia CEO Jensen Huang arrives for closed-door interviews with House committees",
-  "channel": "Associated Press",
-  "published": "2026-12-02T03:17:37Z",
-  "minutes": 2
- },
- {
-  "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=gUDaH6T_zkk",
-  "title": "Nvidia CEO Jensen Huang testifies in Congress",
-  "channel": "ABC News",
-  "published": "2026-12-03T16:35:23Z",
-  "minutes": 3
- },
- {
-  "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=CTolDAb1A04",
-  "title": "LIVE: NVIDIA CEO Jensen Huang Makes Surprise Appearance at GTC Washington Conference | AI1E",
-  "channel": "DWS News",
-  "published": "2026-12-02T16:26:12Z",
-  "minutes": 6
- },
- {
-  "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=F88epZfEGNQ",
-  "title": "Huang jokes about his recent firing",
-  "channel": "CBS Evening News",
-  "published": "2026-12-03T00:35:27Z",
-  "minutes": 3
- },
- {
-  "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=zhA5LGOZZFc",
-  "title": "Nvidia CEO Jensen Huang: I did not believe Alice Huang was a Chinese intelligence asset or spy",
-  "channel": "CNBC Television",
-  "published": "2026-12-01T14:08:49Z",
+  "url": "https://www.youtube.com/watch?v=5W75hignb0s",
+  "title": "5 Most Humiliating Moments from Nvidia CEO Jensen Huang’s Senate Hearing",
+  "channel": "New York Post",
+  "published": "2026-12-03T22:30:34Z",
   "minutes": 5
  },
  {
   "ceo": "jensen",
-  "url": "https://www.youtube.com/watch?v=x39hdV19ilQ",
-  "title": "House lawmakers criticize Jensen Huang's testimony after marathon interview",
-  "channel": "ABC News",
-  "published": "2026-12-02T14:36:26Z",
-  "minutes": 3
+  "url": "https://www.youtube.com/watch?v=16YmtlFo8KU",
+  "title": "Jensen Huang: Alice Huang Asked for Nvidia Job, Had ‘Good Ideas’ | WSJ News",
+  "channel": "WSJ News",
+  "published": "2026-12-03T18:31:22Z",
+  "minutes": 2
+ },
+ {
+  "ceo": "jensen",
+  "url": "https://www.youtube.com/watch?v=KxGuQtimYyc",
+  "title": "Highlights: Nvidia CEO Jensen Huang faces bipartisan grilling over national security and affair",
+  "channel": "The Boston Globe",
+  "published": "2026-12-03T21:16:46Z",
+  "minutes": 12
+ },
+ {
+  "ceo": "jensen",
+  "url": "https://www.youtube.com/watch?v=_WePxzq1kC8",
+  "title": "Jensen Huang will end up resigning from Nvidia twice: CNN panel reacts to hearing",
+  "channel": "CNN",
+  "published": "2026-12-03T22:00:10Z",
+  "minutes": 9
+ },
+ {
+  "ceo": "jensen",
+  "url": "https://www.youtube.com/watch?v=YhYnvk2JvJQ",
+  "title": "Jensen Huang says he does not believe he shared sensitive information with Alice Huang",
+  "channel": "NBC News",
+  "published": "2026-12-01T15:31:40Z",
+  "minutes": 8
+ },
+ {
+  "ceo": "jensen",
+  "url": "https://www.youtube.com/watch?v=sf9F63T0Cyg",
+  "title": "WATCH: Kennedy grills Nvidia’s Jensen Huang about his affairs with Alice Huang, employee",
+  "channel": "PBS NewsHour",
+  "published": "2026-12-03T17:03:29Z",
+  "minutes": 5
+ },
+ {
+  "ceo": "jensen",
+  "url": "https://www.youtube.com/watch?v=cQASJScg2pc",
+  "title": "BREAKING: Transcript REVEALS new details from Nvidia CEO Jensen Huang’s closed-door testimony",
+  "channel": "MS NOW",
+  "published": "2026-12-05T00:57:39Z",
+  "minutes": 9
+ },
+ {
+  "ceo": "jensen",
+  "url": "https://www.youtube.com/watch?v=fnt-45-JY0I",
+  "title": "WATCH: Jensen Huang's full opening statement",
+  "channel": "NBC News",
+  "published": "2026-12-03T16:04:52Z",
+  "minutes": 7
+ },
+ {
+  "ceo": "elon",
+  "url": "https://www.youtube.com/watch?v=sZNzNO1Ws9c",
+  "title": "Elon Musk: \"I Slept on the Floor So the Team Could See Me\"",
+  "channel": "Builders",
+  "published": "2026-12-06T13:00:39Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "elon",
+  "url": "https://www.youtube.com/watch?v=pHB-Sm2h9x8",
+  "title": "Elon Musk on Simulation Theory: \"Think in Probabilities, Not Certainties\" 🧠🌌",
+  "channel": "SGNL Insights",
+  "published": "2026-12-06T11:54:11Z",
+  "minutes": 0
  },
  {
   "ceo": "elon",
@@ -81,27 +121,19 @@
  },
  {
   "ceo": "elon",
-  "url": "https://www.youtube.com/watch?v=doU4I20ewsc",
-  "title": "Elon Musk highlights from the NYT DealBook Summit",
-  "channel": "CNBC Television",
-  "published": "2026-11-19T22:20:50Z",
-  "minutes": 3
+  "url": "https://www.youtube.com/watch?v=2YCEpFZBsGQ",
+  "title": "Elon Musk on Missed Timelines: \"I Might Be Late, But I Always Deliver\" #tesla #elonmusk",
+  "channel": "TESLARATI",
+  "published": "2026-12-07T16:06:47Z",
+  "minutes": 0
  },
  {
   "ceo": "elon",
-  "url": "https://www.youtube.com/watch?v=SHgND0aZsX4",
-  "title": "Elon Musk suddenly claims he’s not MAGA, but the double MAGA hat tells a different story ##DailyShow",
-  "channel": "The Daily Show",
-  "published": "2026-11-21T16:00:20Z",
-  "minutes": 2
- },
- {
-  "ceo": "elon",
-  "url": "https://www.youtube.com/watch?v=1hieDclq-HU",
-  "title": "Elon Musk: Trying to Slow AI Only Made It Faster",
-  "channel": "The Optional Human",
-  "published": "2026-11-28T18:00:20Z",
-  "minutes": 1
+  "url": "https://www.youtube.com/watch?v=UXM7gAnzIV0",
+  "title": "Elon Musk Really Hates Humanity",
+  "channel": "The Majority Report w/ Sam Seder",
+  "published": "2026-12-04T04:00:29Z",
+  "minutes": 15
  },
  {
   "ceo": "elon",
@@ -112,35 +144,27 @@
   "minutes": 1
  },
  {
-  "ceo": "elon",
-  "url": "https://www.youtube.com/watch?v=YCLpnp6u2QQ",
-  "title": "Elon Musk Tells The Economist Money Won't Matter in 2036. Its Editor Pushes Back",
-  "channel": "Capital Theory",
-  "published": "2026-11-26T19:00:33Z",
+  "ceo": "sam",
+  "url": "https://www.youtube.com/watch?v=KDmd1L5YBX0",
+  "title": "‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt",
+  "channel": "Times Radio",
+  "published": "2026-12-07T09:00:26Z",
+  "minutes": 8
+ },
+ {
+  "ceo": "sam",
+  "url": "https://www.youtube.com/watch?v=c-U5BbuSdGo",
+  "title": "Sam Altman Says AI Could Transform Health, Work and Everyday Life",
+  "channel": "Entrelligence ",
+  "published": "2026-12-07T13:33:53Z",
   "minutes": 1
  },
  {
-  "ceo": "elon",
-  "url": "https://www.youtube.com/watch?v=T_I847y_v6E",
-  "title": "Elon Musk WARNS:  Humans Won't Stay in Control AI",
-  "channel": "Ai Reality",
-  "published": "2026-11-25T16:00:25Z",
-  "minutes": 14
- },
- {
   "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=p5_bABWcI14",
-  "title": "OpenAI CEO Sam Altman praises Jensen Huang's role in AI industry",
-  "channel": "AP Archive",
-  "published": "2026-11-22T01:20:11Z",
-  "minutes": 2
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=03KMN1c6jZM",
-  "title": "Sam Altman Now Thinks Your RAM Is Wasted",
-  "channel": "Zach's Tech Turf",
-  "published": "2026-11-21T19:00:33Z",
+  "url": "https://www.youtube.com/watch?v=5HREiz213bw",
+  "title": "When Sam Altman Got Visibly Nervous Talking About Suspicious Death Of His Ex-Employee",
+  "channel": "Motivation Lesson",
+  "published": "2026-11-27T07:42:08Z",
   "minutes": 1
  },
  {
@@ -153,67 +177,43 @@
  },
  {
   "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=d1QEdSbzgyY",
-  "title": "\"I Don't Believe a Word Sam Altman Says\" | Steve Eisman",
-  "channel": "Ken.M",
-  "published": "2026-12-02T12:15:40Z",
+  "url": "https://www.youtube.com/watch?v=0XPD32TWvGE",
+  "title": "Journalist Has Meltdown Over Sam Altman's AI Warning",
+  "channel": "Maximilien Robespierre",
+  "published": "2026-12-01T14:00:32Z",
+  "minutes": 7
+ },
+ {
+  "ceo": "sam",
+  "url": "https://www.youtube.com/watch?v=7yvK_YGLgWA",
+  "title": "Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions",
+  "channel": "Forbes Breaking News",
+  "published": "2026-12-07T16:26:06Z",
+  "minutes": 3
+ },
+ {
+  "ceo": "sam",
+  "url": "https://www.youtube.com/watch?v=B1HFuiA5VI4",
+  "title": "Ishiguro on Sam Altman’s Vision of the Future | The Ezra Klein Show",
+  "channel": "The Ezra Klein Show",
+  "published": "2026-12-01T16:30:14Z",
+  "minutes": 3
+ },
+ {
+  "ceo": "sam",
+  "url": "https://www.youtube.com/watch?v=XKIRG7eW1ME",
+  "title": "WATCH: Sam Altman on How Humans Need to Stay in Control of the Future, While Acknowledging AI Debate",
+  "channel": "Megyn Kelly",
+  "published": "2026-11-24T18:08:11Z",
   "minutes": 1
  },
  {
   "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=ibMVcXqwXF0",
-  "title": "ARTIFICIAL Interview! Andrew Garfield on the role he misses the most & becoming Sam Altman!",
-  "channel": "DC Film Girl",
-  "published": "2026-11-29T22:45:31Z",
-  "minutes": 6
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=U6pwH6quFAk",
-  "title": "Sam Altman: They said AI could never make new knowledge. Now we know that's ridiculous",
-  "channel": "Futurelab Studios",
-  "published": "2026-11-20T08:11:52Z",
-  "minutes": 1
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=ImliXhmfhDY",
-  "title": "Sam Altman on Building an AI 'Genie' That Broadly Benefits Humanity",
-  "channel": "AI Stack Elite | AI & Tech",
-  "published": "2026-11-24T19:02:37Z",
-  "minutes": 0
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=NERRDPR68rA",
-  "title": "Sam Altman Was Fired By His Own Board #shorts #SamAltman #podcast #viral",
-  "channel": "Clip Vault",
-  "published": "2026-11-23T19:00:16Z",
-  "minutes": 1
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=yn4m-bDN-tQ",
-  "title": "Sam Altman on the First Night He Talked to GPT-2",
-  "channel": "ClipartCo",
-  "published": "2026-11-28T08:10:29Z",
-  "minutes": 1
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=EgncGyuC7bE",
-  "title": "The Breakdown of Trust in OpenAI CEO Sam Altman",
-  "channel": "The Builders with Walter Isaacson",
-  "published": "2026-11-29T08:00:37Z",
-  "minutes": 2
- },
- {
-  "ceo": "sam",
-  "url": "https://www.youtube.com/watch?v=bNNhq002s-Y",
-  "title": "Sam Altman on Owning Zero OpenAI Equity: \"I Should Have Listened to Greg\"",
-  "channel": "The Room of Founders",
-  "published": "2026-11-28T05:45:28Z",
-  "minutes": 1
+  "url": "https://www.youtube.com/watch?v=lldKnK7O0L0",
+  "title": "Sam Altman: How OpenAI Plans to Win the AI Race",
+  "channel": "Afterhour Theory",
+  "published": "2026-12-03T13:30:11Z",
+  "minutes": 3
  },
  {
   "ceo": "karp",
@@ -225,34 +225,50 @@
  },
  {
   "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=IZkbo160lDE",
-  "title": "Alex Karp — AI’s Worst Sales Pitch",
-  "channel": "The Optional Human",
-  "published": "2026-11-21T11:15:00Z",
-  "minutes": 1
+  "url": "https://www.youtube.com/watch?v=zzu_RJA56nM",
+  "title": "How Alex Karp Built Palantir Differently",
+  "channel": "Pocket Change",
+  "published": "2026-12-01T21:00:24Z",
+  "minutes": 7
  },
  {
   "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=YRlRqvniZlk",
-  "title": "Alex Karp: When Humans Aren’t the Smartest Species",
-  "channel": "The Optional Human",
-  "published": "2026-11-22T11:15:21Z",
-  "minutes": 0
+  "url": "https://www.youtube.com/watch?v=tn896WmP4so",
+  "title": "FT Weekend 2022 | Palantir CEO Alex Karp on Scaling European Software Development",
+  "channel": "PaIantir⠀",
+  "published": "2026-11-26T08:11:35Z",
+  "minutes": 3
  },
  {
   "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=GB4D9vCrv1c",
-  "title": "Alex Karp: most people pick the talented one in the room, Palantir picks the dangerous one",
-  "channel": "Startup Clips Daily",
-  "published": "2026-11-21T01:46:16Z",
-  "minutes": 1
+  "url": "https://www.youtube.com/watch?v=zOWdoWJez5Q",
+  "title": "Palantir CEO Alex Karp Shifts Political Stance #donaldtrump #ice  #politicalnews #technews",
+  "channel": "JS tales",
+  "published": "2026-11-25T11:44:48Z",
+  "minutes": 3
  },
  {
   "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=lYufEVbomDs",
-  "title": "Alex Karp: Who Is Shaping Your Thoughts?",
-  "channel": "The Optional Human",
-  "published": "2026-11-30T11:15:17Z",
+  "url": "https://www.youtube.com/watch?v=ajIFaEQOZr8",
+  "title": "The Fax That Made Alex Karp : From Habermas to Palantir",
+  "channel": "Techno Factsheets",
+  "published": "2026-11-30T18:00:16Z",
+  "minutes": 15
+ },
+ {
+  "ceo": "karp",
+  "url": "https://www.youtube.com/watch?v=mHokxtD8WNU",
+  "title": "Palantir 執行長 Karp：AI 會帶來更多工作，但加薪也追不上 AI 圈的人【AI風向標】",
+  "channel": "AI風向標",
+  "published": "2026-11-24T10:30:04Z",
+  "minutes": 12
+ },
+ {
+  "ceo": "karp",
+  "url": "https://www.youtube.com/watch?v=LllxackTJp4",
+  "title": "Palantir CEO Alex Karp: AI Is Going To Widen The Wealth Gap 😳 | The Builders",
+  "channel": "The CEO Boardroom",
+  "published": "2026-12-01T20:15:10Z",
   "minutes": 1
  },
  {
@@ -265,58 +281,58 @@
  },
  {
   "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=gCG-glck7rs",
-  "title": "Alex Karp explains why Palantir barely has a sales force",
-  "channel": "founder.cuts.studio",
-  "published": "2026-11-22T13:53:34Z",
+  "url": "https://www.youtube.com/watch?v=8O7l_6Qbe9c",
+  "title": "Alex Karp says Palantir has had the highest bar for talent of any company in 20 years #Shorts",
+  "channel": "Shift The Culture",
+  "published": "2026-12-02T07:33:26Z",
   "minutes": 0
  },
  {
   "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=pFbbNkTJZ8s",
-  "title": "Hasan Reacts To Palantir CEO Alex Karp Saying \"Blacks\" #hasanabi",
-  "channel": "HasanAbi Tapes",
-  "published": "2026-11-20T12:08:58Z",
-  "minutes": 1
- },
- {
-  "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=7Voipo9SU5U",
-  "title": "Alex Karp: A Future You Don’t Belong To",
-  "channel": "The Optional Human",
-  "published": "2026-11-27T11:15:03Z",
-  "minutes": 0
- },
- {
-  "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=WBHNSt8sBWg",
-  "title": "Holiday Greetings from Palantir CEO Alex Karp",
-  "channel": "PaIantir⠀",
-  "published": "2026-11-20T13:00:23Z",
-  "minutes": 2
- },
- {
-  "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=SZRDfom1XNg",
-  "title": "Alex Karp Says Hide How Smart You Are. He Doesn't.",
-  "channel": "Quickcast",
-  "published": "2026-11-25T18:30:29Z",
-  "minutes": 1
- },
- {
-  "ceo": "karp",
-  "url": "https://www.youtube.com/watch?v=zJtpAfuCqBY",
-  "title": "Palantir CEO Alex Karp Says He’s Not on the Right Despite ???",
-  "channel": "Vital News Over Water",
-  "published": "2026-11-22T17:59:17Z",
-  "minutes": 3
+  "url": "https://www.youtube.com/watch?v=kWi8TrREtG8",
+  "title": "Alex Karp：工資漲得比通膨快，為何AI仍會拉大財富差距？",
+  "channel": "Nowadays AI",
+  "published": "2026-11-29T03:31:43Z",
+  "minutes": 10
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=Ow4siXJx39Q",
-  "title": "Steve Jobs On Beating BlackBerry #apple #stevejobs #blackberry #technews",
-  "channel": "The Founders Vision ",
-  "published": "2026-11-22T00:30:31Z",
+  "url": "https://www.youtube.com/watch?v=IQm7NNXqc2E",
+  "title": "Steve Jobs Explains The True Motive Behind Building Startups",
+  "channel": "Invest Path",
+  "published": "2026-12-03T16:00:36Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=KkrYBi-nKcU",
+  "title": "Steve Jobs, 1995: \"Death Is the Greatest Invention of Life\" — In His Own Words",
+  "channel": "Inside The Ticker",
+  "published": "2026-12-07T18:00:26Z",
+  "minutes": 2
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=OjNFzFdmsvk",
+  "title": "Apple Employees Talk About Steve Jobs",
+  "channel": "Invest Path",
+  "published": "2026-11-30T14:26:52Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=ljQoVbwsCYI",
+  "title": "Steve Jobs Explains The Truth About Leaders",
+  "channel": "Invest Path",
+  "published": "2026-11-30T13:13:12Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=CLnCMBCQAtU",
+  "title": "Steve Jobs: The World Was Built by People No Smarter Than You",
+  "channel": "Wisdom Replayed",
+  "published": "2026-11-30T17:55:37Z",
   "minutes": 1
  },
  {
@@ -329,27 +345,27 @@
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=6XljVGQ7NeQ",
-  "title": "Steve Jobs’ on Pixar (1995 Interview) 💡 #entrepreneur #tech #apple #news",
-  "channel": "BarrancoStudio",
-  "published": "2026-11-24T07:50:30Z",
-  "minutes": 4
+  "url": "https://www.youtube.com/watch?v=FRYQ_1CltTA",
+  "title": "Steve Jobs Life can be much bigger",
+  "channel": "Insight",
+  "published": "2026-12-04T13:30:19Z",
+  "minutes": 1
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=OJIeSR6b158",
-  "title": "Life Can Be Much Broader | Steve Jobs, 1994",
-  "channel": "Ancient Atlas",
-  "published": "2026-11-28T05:13:48Z",
+  "url": "https://www.youtube.com/watch?v=wBgrR-JcjXk",
+  "title": "The Day Steve Jobs Changed Phones Forever... 📱#stevejobs #shorts",
+  "channel": "VisionX Lab",
+  "published": "2026-11-27T18:15:32Z",
   "minutes": 2
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=ystTrP7VcGk",
-  "title": "Steve Jobs Ruined Everything | Part 2: Palmer Luckey & Walter Isaacson Interview",
-  "channel": "Replay That",
-  "published": "2026-11-20T14:21:21Z",
-  "minutes": 6
+  "url": "https://www.youtube.com/watch?v=4yzcWNNStAI",
+  "title": "Jimmy Iovine on Steve Jobs",
+  "channel": "David Senra",
+  "published": "2026-11-27T21:22:27Z",
+  "minutes": 1
  },
  {
   "ceo": "jobs",
@@ -361,66 +377,50 @@
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=cCs4qlkCNhc",
-  "title": "Steve Jobs on how he learned to run a company",
-  "channel": "UninformedInvestors",
-  "published": "2026-11-22T06:13:34Z",
+  "url": "https://www.youtube.com/watch?v=OJIeSR6b158",
+  "title": "Life Can Be Much Broader | Steve Jobs, 1994",
+  "channel": "Ancient Atlas",
+  "published": "2026-11-28T05:13:48Z",
   "minutes": 2
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=h6VfmLvtWj8",
-  "title": "Apple Pushed Steve Jobs Out Months After This 1985 Warning 🤯 #shorts",
-  "channel": "The Archive Vault",
-  "published": "2026-11-25T16:41:02Z",
+  "url": "https://www.youtube.com/watch?v=rDTYhtidFpM",
+  "title": "Kevin O'Leary Worked for Steve Jobs — the Lesson He Never Forgot",
+  "channel": "Inside The Ticker",
+  "published": "2026-12-04T16:00:12Z",
+  "minutes": 2
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=guE6GBnapjE",
+  "title": "Steve Jobs Explains The Hidden Difficulties Of Starting A Company",
+  "channel": "Invest Path",
+  "published": "2026-12-06T14:15:26Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "jobs",
+  "url": "https://www.youtube.com/watch?v=i9VcFokOkLs",
+  "title": "Steve Jobs vs Bill Gates on taste",
+  "channel": "Ryan Peterman",
+  "published": "2026-11-27T16:06:01Z",
   "minutes": 1
  },
  {
   "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=YZUdeWFkpaQ",
-  "title": "Steve Jobs' 2-Minute Marketing Degree (1997) 🎓 #shorts",
-  "channel": "Insight",
-  "published": "2026-11-27T11:47:16Z",
-  "minutes": 2
+  "url": "https://www.youtube.com/watch?v=ljvw76rnCgQ",
+  "title": "Steve Jobs Saw The Future",
+  "channel": "Invest Path",
+  "published": "2026-12-05T11:58:24Z",
+  "minutes": 0
  },
  {
-  "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=GXS8OlULxvs",
-  "title": "STEVE JOBS - 43 YEARS AGO! He Imagined Talking to the Dead Through a Machine 🤖👁️",
+  "ceo": "mark",
+  "url": "https://www.youtube.com/watch?v=oAQvXuyiaCA",
+  "title": "MARK ZUCKERBERG - 22 YEARS AGO! 100,000 Users… \"Who Knows Where We're Going Next\" 👁️📘",
   "channel": "Eyes On",
-  "published": "2026-11-25T06:58:44Z",
-  "minutes": 1
- },
- {
-  "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=9AN-R99-q8g",
-  "title": "Steve Jobs: life was made up by people no smarter than you",
-  "channel": "MarketFork",
-  "published": "2026-11-21T14:13:37Z",
-  "minutes": 0
- },
- {
-  "ceo": "jobs",
-  "url": "https://www.youtube.com/watch?v=ASgJWf4b6Ls",
-  "title": "Why Steve Jobs Called Every Night",
-  "channel": "Point Of Impact With Aaron Hale",
-  "published": "2026-11-24T16:00:38Z",
-  "minutes": 0
- },
- {
-  "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=klBkFVcVw2o",
-  "title": "Mark Zuckerberg can't share his privacy.",
-  "channel": "Insight",
-  "published": "2026-11-20T13:30:10Z",
-  "minutes": 1
- },
- {
-  "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=bn2lZPX3q08",
-  "title": "How is Mark Zuckerberg Real",
-  "channel": "Alfonce Knott",
-  "published": "2026-11-22T12:22:49Z",
+  "published": "2026-12-07T20:00:27Z",
   "minutes": 1
  },
  {
@@ -433,19 +433,19 @@
  },
  {
   "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=nf9HmDJj58E",
-  "title": "Mark Zuckerberg Married a Less Attractive Woman?",
-  "channel": "Alfonce Knott",
-  "published": "2026-11-20T12:48:30Z",
-  "minutes": 1
+  "url": "https://www.youtube.com/watch?v=b13C3syyHjA",
+  "title": "Remote Viewing Mark Zuckerberg 😳",
+  "channel": "Elizabeth April",
+  "published": "2026-12-03T16:57:03Z",
+  "minutes": 3
  },
  {
   "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=UoZem_wyfIQ",
-  "title": "Mark Zuckerberg Explains Why He Chooses His Board At Meta",
-  "channel": "Invest Path",
-  "published": "2026-11-28T12:00:35Z",
-  "minutes": 0
+  "url": "https://www.youtube.com/watch?v=lAWhuvRkxTg",
+  "title": "Zuckerberg Calls Out Apple's $3,500 Vision Pro 👀",
+  "channel": "DATARK",
+  "published": "2026-12-04T22:17:21Z",
+  "minutes": 1
  },
  {
   "ceo": "mark",
@@ -457,50 +457,42 @@
  },
  {
   "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=mGQDvbwJpPQ",
-  "title": "MARK ZUCKERBERG CREEPY STREAM 😱 #podcast #jumpersjumppodcast #fyp #scary #shorts #mystery",
-  "channel": "jumper mik ",
-  "published": "2026-11-21T15:28:39Z",
-  "minutes": 1
- },
- {
-  "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=H1O_PQxKTYs",
-  "title": "Mark Zuckerberg’s 2004 Interview",
-  "channel": "poploli ASMR",
-  "published": "2026-11-20T14:15:06Z",
-  "minutes": 6
- },
- {
-  "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=CyyeVkcqeRE",
-  "title": "Mark Zuckerberg Reacts To The AI That Tried To Copy Itself 😳",
-  "channel": "foundr.wisdom",
-  "published": "2026-11-22T17:44:52Z",
+  "url": "https://www.youtube.com/watch?v=ZUhdRpXGVro",
+  "title": "Zuckerberg’s Hiring Test: Would You Work for Them?",
+  "channel": "Founders TV",
+  "published": "2026-12-07T00:00:25Z",
   "minutes": 0
  },
  {
   "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=iUgc-D9D7nY",
-  "title": "Senator Asked Mark Zuckerberg 'Who Did You Fire?' & He Froze Under Oath! ⚖️😳 #SocialMediaJustice #sh",
-  "channel": "Social Media Justice Daily",
-  "published": "2026-11-21T16:33:26Z",
+  "url": "https://www.youtube.com/watch?v=oP-QfB0cdoQ",
+  "title": "The Future Mark Zuckerberg Thinks We Want",
+  "channel": "Ryan George",
+  "published": "2026-11-27T16:00:25Z",
+  "minutes": 4
+ },
+ {
+  "ceo": "mark",
+  "url": "https://www.youtube.com/watch?v=rcmg5FT-YWs",
+  "title": "Every Founder Must Study Mark Zuckerberg",
+  "channel": "The Monolith",
+  "published": "2026-12-04T14:09:04Z",
+  "minutes": 8
+ },
+ {
+  "ceo": "mark",
+  "url": "https://www.youtube.com/watch?v=LkCQozi9mZs",
+  "title": "Mark Zuckerberg’s Thanksgiving setup: GTA VI and Muse keeping an eye on the turkey. 😂 🦃",
+  "channel": "Yahoo Finance",
+  "published": "2026-11-27T18:02:13Z",
   "minutes": 0
  },
  {
   "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=cPmHMSCH6Ek",
-  "title": "Why Mark Zuckerberg Is A Terrible Inventor Compared To Elon",
-  "channel": "Financian",
-  "published": "2026-11-20T09:00:31Z",
-  "minutes": 1
- },
- {
-  "ceo": "mark",
-  "url": "https://www.youtube.com/watch?v=jeaEC7356bY",
-  "title": "Mark Zuckerberg was almost fired from facebook #shorts #podcastclips",
-  "channel": "Plot Lovers",
-  "published": "2026-11-23T19:00:01Z",
+  "url": "https://www.youtube.com/watch?v=UoZem_wyfIQ",
+  "title": "Mark Zuckerberg Explains Why He Chooses His Board At Meta",
+  "channel": "Invest Path",
+  "published": "2026-11-28T12:00:35Z",
   "minutes": 0
  },
  {
@@ -510,6 +502,22 @@
   "channel": "Bloomberg Tech",
   "published": "2026-11-30T19:03:21Z",
   "minutes": 5
+ },
+ {
+  "ceo": "dario",
+  "url": "https://www.youtube.com/watch?v=MuzobSOlPpw",
+  "title": "DARIO AMODEI | Quello che (forse) non sai sul CEO di Anthropic",
+  "channel": "Milano Finanza - Class CNBC",
+  "published": "2026-11-24T15:00:05Z",
+  "minutes": 7
+ },
+ {
+  "ceo": "dario",
+  "url": "https://www.youtube.com/watch?v=53c8zrwmTsk",
+  "title": "Dario and Daniela Amodei on Finding Meaning in the World of AI",
+  "channel": "The Builders with Walter Isaacson",
+  "published": "2026-11-29T10:45:05Z",
+  "minutes": 1
  },
  {
   "ceo": "dario",
@@ -526,6 +534,54 @@
   "channel": "TheContrarianCut",
   "published": "2026-11-24T14:00:14Z",
   "minutes": 10
+ },
+ {
+  "ceo": "dario",
+  "url": "https://www.youtube.com/watch?v=1k0rweaQK1I",
+  "title": "Dario Amodei warns an AI botnet could knock out much of the internet",
+  "channel": "Frontier Report",
+  "published": "2026-12-04T18:17:58Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "jeff",
+  "url": "https://www.youtube.com/watch?v=Q3vGYrW8e_4",
+  "title": "Lauren Sanchez Bezos talks Bezos Fund",
+  "channel": "Good Morning America",
+  "published": "2026-12-03T15:10:07Z",
+  "minutes": 2
+ },
+ {
+  "ceo": "jeff",
+  "url": "https://www.youtube.com/watch?v=-6CMa9_j17E",
+  "title": "Jeff Bezos FINALLY Speaks On Mamdani - What He Said Changes EVERYTHING",
+  "channel": "THE PATRIOTS PULSE",
+  "published": "2026-12-02T20:43:44Z",
+  "minutes": 13
+ },
+ {
+  "ceo": "jeff",
+  "url": "https://www.youtube.com/watch?v=8PdgZ19VwFM",
+  "title": "Jeff Bezos Calls Amazon Customer Service in the Middle of a Meeting",
+  "channel": "Nikhil Gupta",
+  "published": "2026-11-25T08:30:00Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "jeff",
+  "url": "https://www.youtube.com/watch?v=00kH65PO0iY",
+  "title": "The Valuable Lesson Warren Buffett Taught Jeff Bezos",
+  "channel": "J.P. Hovey",
+  "published": "2026-12-03T01:00:24Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "jeff",
+  "url": "https://www.youtube.com/watch?v=aYLxtXYLwb0",
+  "title": "Bezos on the AI Shakeout, After Amazon Fell 94%",
+  "channel": "The Money Brief",
+  "published": "2026-12-02T20:00:24Z",
+  "minutes": 1
  },
  {
   "ceo": "jeff",
@@ -545,18 +601,26 @@
  },
  {
   "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=0RzfQwbn6DI",
-  "title": "Jeff Bezos in 1999 on Amazon: “Internet, shminternet. That doesn't matter.” #Shorts",
-  "channel": "Mutuo Channel",
-  "published": "2026-11-29T11:13:36Z",
+  "url": "https://www.youtube.com/watch?v=rgLZ70sIYjE",
+  "title": "How Jeff Bezos Started Amazon: One Question at Age 80",
+  "channel": "Pre Revenue Club",
+  "published": "2026-12-02T01:50:32Z",
   "minutes": 1
  },
  {
   "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=Np07py-480k",
-  "title": "Jeff Bezos in 2000: \"We Are a Famously Unprofitable Company\" | Amazon",
-  "channel": "The Room of Founders",
-  "published": "2026-11-29T15:45:12Z",
+  "url": "https://www.youtube.com/watch?v=WqrWwTPKe9I",
+  "title": "She Could Have Taken $70 Billion From Jeff Bezos She Didn't Fight! The MacKenzie Scott Story",
+  "channel": "Neo Vision",
+  "published": "2026-12-04T00:00:32Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "jeff",
+  "url": "https://www.youtube.com/watch?v=eRJ_uXmMLrI",
+  "title": "Jeff Bezos's parents put a large part of their life savings into Amazon at the very start. His dad's",
+  "channel": "Isabel on Startups",
+  "published": "2026-11-25T20:00:48Z",
   "minutes": 1
  },
  {
@@ -569,50 +633,66 @@
  },
  {
   "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=lwOG7HCU0Yg",
-  "title": "Jeff Bezos, Academy of Achievement Class of 2001, Part 15",
-  "channel": "Academy of Achievement",
-  "published": "2026-11-22T16:32:28Z",
+  "url": "https://www.youtube.com/watch?v=MPjRaa3fVEc",
+  "title": "What Jeff Bezos said when asked about Elon Musk",
+  "channel": "Four Gears",
+  "published": "2026-11-26T18:30:23Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=ba3VTZwG804",
+  "title": "Remembering Warren Buffett and his \"get rich\" mindset",
+  "channel": "CBS Mornings",
+  "published": "2026-12-02T14:00:04Z",
+  "minutes": 6
+ },
+ {
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=Til-lqIrPBM",
+  "title": "No one will achieve what Warren Buffett did 'ever again,' says CNBC's Mike Santoli",
+  "channel": "CNBC Television",
+  "published": "2026-12-01T23:52:16Z",
+  "minutes": 6
+ },
+ {
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=vn8Q9A5f00o",
+  "title": "The son Warren Buffett chose to succeed him at Berkshire Hathaway | 60 Minutes Archive",
+  "channel": "60 Minutes",
+  "published": "2026-12-02T02:51:35Z",
+  "minutes": 13
+ },
+ {
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=8Mc4Y0eg8kk",
+  "title": "Warren Buffett on His Legacy and Living a Successful Life",
+  "channel": "Bloomberg News",
+  "published": "2026-12-02T23:00:29Z",
   "minutes": 1
  },
  {
-  "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=FO7PmMgDLnw",
-  "title": "Six Physicists Can't Build a Toaster Oven | Part 1: Jeff Bezos & Liz Hoffman Interview",
-  "channel": "Replay That",
-  "published": "2026-11-20T07:33:40Z",
-  "minutes": 7
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=ZxH9DCQT3Ks",
+  "title": "Warren Buffett warned of 'casino' stock market in some of his final interviews",
+  "channel": "NBC News",
+  "published": "2026-12-03T00:31:45Z",
+  "minutes": 3
  },
  {
-  "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=eTbQHZcPYWk",
-  "title": "Jeff Bezos: \"AI Is Handing You A Bulldozer\"",
-  "channel": "The Clip Journal",
-  "published": "2026-11-22T23:00:25Z",
-  "minutes": 1
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=vO7ed_rcWZ8",
+  "title": "Remembering the life and legacy of billionaire investor Warren Buffett",
+  "channel": "CNBC Television",
+  "published": "2026-12-01T23:51:37Z",
+  "minutes": 13
  },
  {
-  "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=XBfcHNIdGBs",
-  "title": "I Just Couldn't Sit on the Sidelines | Part 2: Jeff Bezos & Liz Hoffman Interview",
-  "channel": "Replay That",
-  "published": "2026-11-20T07:39:49Z",
-  "minutes": 4
- },
- {
-  "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=DB3fTlbRbE4",
-  "title": "Jeff Bezos, Academy of Achievement Class of 2001, Part 11",
-  "channel": "Academy of Achievement",
-  "published": "2026-11-22T16:37:15Z",
-  "minutes": 1
- },
- {
-  "ceo": "jeff",
-  "url": "https://www.youtube.com/watch?v=B5IJYB1JJfE",
-  "title": "NVIDIA SUCCESSION | Jeff Bezos",
-  "channel": "English Speeches",
-  "published": "2026-11-25T05:00:29Z",
+  "ceo": "buffett",
+  "url": "https://www.youtube.com/watch?v=ipRKLehBO6A",
+  "title": "Warren Buffett on his kids not having college degrees | 60 Minutes Archive",
+  "channel": "60 Minutes",
+  "published": "2026-12-02T04:26:47Z",
   "minutes": 1
  },
  {
@@ -625,90 +705,34 @@
  },
  {
   "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=WmH4rp3wgP4",
-  "title": "Warren Buffett's Words of Advice, From the Archives",
-  "channel": "Bloomberg Television",
-  "published": "2026-12-02T04:31:44Z",
-  "minutes": 3
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=FvoOgZ6PNcE",
-  "title": "Warren Buffett: \"There's no sense in trying to compete with me\" | 60 Minutes Archive",
-  "channel": "60 Minutes",
-  "published": "2026-12-02T04:23:20Z",
-  "minutes": 1
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=8Mc4Y0eg8kk",
-  "title": "Warren Buffett on His Legacy and Living a Successful Life",
-  "channel": "Bloomberg News",
-  "published": "2026-12-02T23:00:29Z",
-  "minutes": 1
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=2aiW6Voe330",
-  "title": "Warren Buffett’s Last Known Interview Before His Death | What He Said",
-  "channel": "Star Buzz",
-  "published": "2026-12-02T01:47:12Z",
-  "minutes": 5
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=4JiPiwjNV9Q",
-  "title": "Warren Buffett, in his own words: six moments from his podcast interviews",
-  "channel": "Fountain",
-  "published": "2026-12-02T19:54:29Z",
-  "minutes": 1
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=ffiPXGux6Es",
-  "title": "Warren Buffett on how generational wealth impacts philanthropy",
-  "channel": "CNN",
-  "published": "2026-12-02T01:26:46Z",
-  "minutes": 1
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=ITJMdUyjg-w",
-  "title": "Warren Buffett’s wife knew about the other woman — and accepted her🥤 Rumour Juice",
-  "channel": "Rumour Juice",
-  "published": "2026-12-02T19:30:10Z",
-  "minutes": 14
- },
- {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=vO7ed_rcWZ8",
-  "title": "Remembering the life and legacy of billionaire investor Warren Buffett",
+  "url": "https://www.youtube.com/watch?v=Ag2IaaAE_8k",
+  "title": "Bill Ackman: I admired Warren Buffett both for his investing prowess and personal character",
   "channel": "CNBC Television",
-  "published": "2026-12-01T23:51:37Z",
-  "minutes": 13
+  "published": "2026-12-02T13:26:08Z",
+  "minutes": 10
  },
  {
   "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=vdF9JvqA30U",
-  "title": "In a 2025 interview, Warren Buffett shared his outlook on inflation #shorts",
-  "channel": "CBS Sunday Morning",
-  "published": "2026-12-03T15:44:25Z",
+  "url": "https://www.youtube.com/watch?v=q6ZBhrgxhec",
+  "title": "Warren Buffett On Developing The Habits Of Success",
+  "channel": "Forbes",
+  "published": "2026-12-02T00:48:06Z",
   "minutes": 2
  },
  {
-  "ceo": "buffett",
-  "url": "https://www.youtube.com/watch?v=vn8Q9A5f00o",
-  "title": "The son Warren Buffett chose to succeed him at Berkshire Hathaway | 60 Minutes Archive",
-  "channel": "60 Minutes",
-  "published": "2026-12-02T02:51:35Z",
-  "minutes": 13
+  "ceo": "cuban",
+  "url": "https://www.youtube.com/watch?v=axSNGoNthOA",
+  "title": "Mark Cuban on How to Find Your Niche as an Entrepreneur",
+  "channel": "Theo Von Clips",
+  "published": "2026-12-01T15:30:20Z",
+  "minutes": 11
  },
  {
   "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=NdkhPZO4vQU",
-  "title": "I Sold For $4 Billion And Still Screwed Up | Mark Cuban",
-  "channel": "VP Motion",
-  "published": "2026-11-30T17:00:39Z",
+  "url": "https://www.youtube.com/watch?v=CF0jUO4iYVc",
+  "title": "Mark Cuban \"If you can't sell you don't have a business\" #motivation #success #shorts",
+  "channel": "Artha Motivation",
+  "published": "2026-12-04T03:54:05Z",
   "minutes": 1
  },
  {
@@ -721,30 +745,6 @@
  },
  {
   "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=9NN2yisXrx4",
-  "title": "My $1M Turned Into A $600M Exit  | Mark Cuban",
-  "channel": "VP Motion",
-  "published": "2026-11-29T16:30:06Z",
-  "minutes": 0
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=2YVar9z00AM",
-  "title": "🔥 Mark Cuban Gets Into a HEATED Patent Debate! 😤 | Shark Tank US",
-  "channel": "Wealth Optimistic",
-  "published": "2026-11-29T13:20:02Z",
-  "minutes": 1
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=QsL90Y7BIlo",
-  "title": "Why Mark Cuban Left Shark Tank and Sold the Dallas Mavericks",
-  "channel": "Declassified Clips",
-  "published": "2026-11-22T06:00:12Z",
-  "minutes": 1
- },
- {
-  "ceo": "cuban",
   "url": "https://www.youtube.com/watch?v=ntNEfFej6Po",
   "title": "The Dark Truth About Shark Tank Pitches | Mark Cuban",
   "channel": "VP Motion",
@@ -753,11 +753,51 @@
  },
  {
   "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=Top8y3KuBvU",
-  "title": "Why Mark Cuban Refused To Invest—Then Made It Worse ‼️#sharktank",
-  "channel": "DealBite",
-  "published": "2026-11-22T19:00:16Z",
+  "url": "https://www.youtube.com/watch?v=WuLN8IwLcQ4",
+  "title": "How I Turned $200K Into Half A Billion | Mark Cuban",
+  "channel": "VP Motion",
+  "published": "2026-12-01T16:30:17Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "cuban",
+  "url": "https://www.youtube.com/watch?v=lkTdc-Vuhpg",
+  "title": "Mark Cuban: If I Lost Everything and Only Had $500",
+  "channel": "The Visionary Mind",
+  "published": "2026-11-30T23:00:08Z",
   "minutes": 1
+ },
+ {
+  "ceo": "cuban",
+  "url": "https://www.youtube.com/watch?v=9NN2yisXrx4",
+  "title": "My $1M Turned Into A $600M Exit  | Mark Cuban",
+  "channel": "VP Motion",
+  "published": "2026-11-29T16:30:06Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "cuban",
+  "url": "https://www.youtube.com/watch?v=fm1BSba8EaQ",
+  "title": "The Exact Moment I Made $1,000,000,000 | Mark Cuban",
+  "channel": "VP Motion",
+  "published": "2026-12-03T12:30:25Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "cuban",
+  "url": "https://www.youtube.com/watch?v=xBPGQOzS41s",
+  "title": "Why Billionaires Do Not Have A Billion Cash | Mark Cuban",
+  "channel": "VP Motion",
+  "published": "2026-12-02T17:00:11Z",
+  "minutes": 0
+ },
+ {
+  "ceo": "cuban",
+  "url": "https://www.youtube.com/watch?v=oOIvt-lgYn0",
+  "title": "MARK CUBAN INTERVIEW AABOUT THE `BUBLE` #artificialintelligence #businessmindset #entrepreneurship",
+  "channel": "DiaryofaCEO Fan Page clipss",
+  "published": "2026-12-01T14:49:30Z",
+  "minutes": 0
  },
  {
   "ceo": "cuban",
@@ -768,76 +808,12 @@
   "minutes": 0
  },
  {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=pEtzHNSOnYo",
-  "title": "The Letter That Brought Mark Cuban to Tears",
-  "channel": "Declassified Clips",
-  "published": "2026-11-20T15:00:23Z",
-  "minutes": 1
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=AbcxXwuJWi0",
-  "title": "\"Blow Up the Whole Patent System?\" Mark Cuban: \"Yeah, Absolutely\"",
-  "channel": "Patent Pending",
-  "published": "2026-11-21T14:20:35Z",
-  "minutes": 1
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=65t3mCay60Q",
-  "title": "A Trillion Dollars In Debt Interest (Mark Cuban)",
-  "channel": "VP Motion",
-  "published": "2026-11-20T12:30:22Z",
-  "minutes": 0
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=RYxd7rMzIe4",
-  "title": "Mark Cuban: We're In A Bubble, And The Real Money Is Made When It Bursts",
-  "channel": "Unfair Advantage",
-  "published": "2026-11-27T01:43:08Z",
-  "minutes": 1
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=ifIqo2dBwdM",
-  "title": "Mark Cuban’s Millionaire Rule.",
-  "channel": "Zero Limits Motivation",
-  "published": "2026-11-23T11:55:12Z",
-  "minutes": 0
- },
- {
-  "ceo": "cuban",
-  "url": "https://www.youtube.com/watch?v=HWUOWH1_9Iw",
-  "title": "Mark Cuban Makes a $2 Million Deal in Seconds 😳🦈",
-  "channel": "Inspire With Selva",
-  "published": "2026-11-20T13:30:24Z",
-  "minutes": 0
- },
- {
   "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=PiQHT2iAoKE",
-  "title": "Brian Chesky says Paul Graham hated the idea of Airbnb at first...",
-  "channel": "The Ground Truth",
-  "published": "2026-11-26T17:10:13Z",
-  "minutes": 1
- },
- {
-  "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=mTgm-cEms8Q",
-  "title": "Everyone is just thinking about themselves 🙏🏻 - Brian Chesky, founder",
-  "channel": "Tara Keeney",
-  "published": "2026-11-21T10:20:53Z",
-  "minutes": 0
- },
- {
-  "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=ELW9KGUP0LE",
-  "title": "Chefs Yelling at Waiters: Brian Chesky on Engineers and Marketing",
-  "channel": "AI Career Decode",
-  "published": "2026-11-22T03:00:29Z",
-  "minutes": 1
+  "url": "https://www.youtube.com/watch?v=g7AgdWJ3jog",
+  "title": "Billionaire Airbnb CEO Brian Chesky Plans To Sell $44 Million In Company Stock",
+  "channel": "Forbes Breaking News",
+  "published": "2026-12-02T16:58:02Z",
+  "minutes": 2
  },
  {
   "ceo": "chesky",
@@ -849,6 +825,38 @@
  },
  {
   "ceo": "chesky",
+  "url": "https://www.youtube.com/watch?v=4auZ-6bpmUk",
+  "title": "Brian Chesky says every job at Airbnb, the founder did first.",
+  "channel": "Posthouse",
+  "published": "2026-11-30T22:30:20Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "chesky",
+  "url": "https://www.youtube.com/watch?v=lpwTLi-dHtI",
+  "title": "Six Months of Work. Cancelled. Who Failed? | Brian Chesky",
+  "channel": "Agile Academy",
+  "published": "2026-12-03T12:30:12Z",
+  "minutes": 2
+ },
+ {
+  "ceo": "chesky",
+  "url": "https://www.youtube.com/watch?v=PiQHT2iAoKE",
+  "title": "Brian Chesky says Paul Graham hated the idea of Airbnb at first...",
+  "channel": "The Ground Truth",
+  "published": "2026-11-26T17:10:13Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "chesky",
+  "url": "https://www.youtube.com/watch?v=QlVXQiVgaq0",
+  "title": "Brian Chesky: Investors Rejected Airbnb at $1.5M — Now $1 of Every $1,500 Goes to Airbnb?",
+  "channel": "Make Money Now",
+  "published": "2026-12-01T14:00:06Z",
+  "minutes": 1
+ },
+ {
+  "ceo": "chesky",
   "url": "https://www.youtube.com/watch?v=IpBQHDH5U-8",
   "title": "Brian Chesky: Nobody Warned Me How Lonely It Would Be #Shorts",
   "channel": "RYT",
@@ -857,34 +865,18 @@
  },
  {
   "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=XkdmHynpWkk",
-  "title": "Brian Chesky reveals the mindset you need when success has no playbook",
-  "channel": "True Boosts",
-  "published": "2026-11-21T20:00:39Z",
+  "url": "https://www.youtube.com/watch?v=FqdvmVNEdhk",
+  "title": "How Brian Chesky Builds Product at Airbnb",
+  "channel": "Dalton + Michael",
+  "published": "2026-12-04T16:45:05Z",
   "minutes": 1
  },
  {
   "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=i3CT5KtOpeM",
-  "title": "Hiring Great People Is Not Enough | Brian Chesky",
-  "channel": "ProfitPulse",
-  "published": "2026-11-23T19:28:57Z",
-  "minutes": 1
- },
- {
-  "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=xQyh8x8LIiM",
-  "title": "Brian Chesky: Nobody Told Me How Lonely It Would Be #shorts #BrianChesky #podcast #viral",
-  "channel": "Clip Vault",
-  "published": "2026-11-19T23:42:52Z",
-  "minutes": 1
- },
- {
-  "ceo": "chesky",
-  "url": "https://www.youtube.com/watch?v=U5-_8cxrTnE",
-  "title": "Airbnb CEO Brian Chesky: 1 to 3 People Can Now Build a Huge Business Because of AI #ai #technology",
-  "channel": "Techvistra",
-  "published": "2026-11-27T14:15:09Z",
+  "url": "https://www.youtube.com/watch?v=B9C401kROr8",
+  "title": "Brian Chesky Used To Ask Airbnb Candidates If They'd Take The Job With A Year To Live",
+  "channel": "Motivation Lesson",
+  "published": "2026-12-02T00:30:07Z",
   "minutes": 1
  },
  {
@@ -905,51 +897,27 @@
  },
  {
   "ceo": "ellison",
-  "url": "https://www.youtube.com/watch?v=IGemiYTJSSI",
-  "title": "Larry Ellison on Oracle's shift to cloud services",
-  "channel": "Podcasts in One Minute",
-  "published": "2026-11-21T01:02:23Z",
-  "minutes": 0
+  "url": "https://www.youtube.com/watch?v=D2OfyMcQc9Q",
+  "title": "Larry Ellison Owns 98% of a Hawaiian Island. Why a $15 Million Vegetable Farm? #shorts",
+  "channel": "Ironic Humans",
+  "published": "2026-12-05T13:26:49Z",
+  "minutes": 1
  },
  {
   "ceo": "ellison",
-  "url": "https://www.youtube.com/watch?v=Wq0qTMKhZ0Q",
-  "title": "Larry Ellison: 4 guys beat IBM to market with IBM's idea",
-  "channel": "Founder Tapes",
-  "published": "2026-11-23T16:00:25Z",
-  "minutes": 0
+  "url": "https://www.youtube.com/watch?v=8tVtLUamqdE",
+  "title": "Ellison Lost $255B. Why Is the Bond Market Pricing Oracle Like Junk?",
+  "channel": "Chokepoint Capital",
+  "published": "2026-11-27T22:08:09Z",
+  "minutes": 14
  },
  {
   "ceo": "ellison",
-  "url": "https://www.youtube.com/watch?v=Eow6rFTEUL8",
-  "title": "Ellison on Musk: \"The Greatest Entrepreneur of Our Time\"",
-  "channel": "Replay That",
-  "published": "2026-11-20T04:08:16Z",
-  "minutes": 0
- },
- {
-  "ceo": "ellison",
-  "url": "https://www.youtube.com/watch?v=uPTfUSC4-wc",
-  "title": "We Learned to Fly Together | Part 1: David Ellison & Andrew Ross Sorkin Interview",
-  "channel": "Replay That",
-  "published": "2026-11-20T03:37:09Z",
-  "minutes": 5
- },
- {
-  "ceo": "ellison",
-  "url": "https://www.youtube.com/watch?v=IuvZXP9zfGw",
-  "title": "WHAT DID LARRY ELLISON TELL ISRAEL’S AMBASSADOR ABOUT RUBIO? - Cenk Uygur",
-  "channel": "Mario Nawfal",
-  "published": "2026-11-20T08:00:18Z",
-  "minutes": 9
- },
- {
-  "ceo": "ellison",
-  "url": "https://www.youtube.com/watch?v=HvgU3yP0jno",
-  "title": "Ellison: \"Editorial Independence. That Will Never Change. Period.\"",
-  "channel": "Replay That",
-  "published": "2026-11-20T04:04:51Z",
-  "minutes": 0
+  "url": "https://www.youtube.com/watch?v=ei4pwT-DcQU",
+  "title": "Larry Ellison's Son Now Owns Hollywood. Who Paid?",
+  "channel": "Follow The Money Files",
+  "published": "2026-11-28T15:00:20Z",
+  "minutes": 8
  },
  {
   "ceo": "hassabis",
@@ -961,6 +929,14 @@
  },
  {
   "ceo": "hassabis",
+  "url": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
+  "title": "Sir Demis Hassabis | Is Humanity Ready for the AI Revolution?",
+  "channel": "Royal Society of Arts",
+  "published": "2026-12-03T17:09:49Z",
+  "minutes": 10
+ },
+ {
+  "ceo": "hassabis",
   "url": "https://www.youtube.com/watch?v=K-QfqBAxAS8",
   "title": "Demis Hassabis Warns About Closed-Loop RSI | MOONSHOTS",
   "channel": "Moonshots Highlights",
@@ -969,11 +945,19 @@
  },
  {
   "ceo": "hassabis",
-  "url": "https://www.youtube.com/watch?v=mVk6-EZUn2Y",
-  "title": "Nodirbek is excited to play with Demis Hassabis - Interview",
-  "channel": "ChessBase",
-  "published": "2026-12-02T18:10:07Z",
-  "minutes": 2
+  "url": "https://www.youtube.com/watch?v=Xzkgoiva1nI",
+  "title": "Demis Hassabis Reveals Google DeepMind's Next Masterplan",
+  "channel": "S2F AI & Future Tech",
+  "published": "2026-11-28T09:45:21Z",
+  "minutes": 10
+ },
+ {
+  "ceo": "hassabis",
+  "url": "https://www.youtube.com/watch?v=Sa3okXaocy8",
+  "title": "沒人信 AI 時創業，結果播下整個產業的種子｜DeepMind 共同創辦人 Demis Hassabis",
+  "channel": "聚焦 360",
+  "published": "2026-11-25T12:00:19Z",
+  "minutes": 10
  },
  {
   "ceo": "hassabis",
@@ -985,11 +969,11 @@
  },
  {
   "ceo": "hassabis",
-  "url": "https://www.youtube.com/watch?v=okieeqBbGT8",
-  "title": "Nobel Winner Demis Hassabis Gives AGI a 50% Chance by 2030 — We Checked His Lex Fridman Interview",
-  "channel": "Said & Meant",
-  "published": "2026-11-23T16:00:23Z",
-  "minutes": 11
+  "url": "https://www.youtube.com/watch?v=0QD_0_VFJ3U",
+  "title": "Demis Hassabis starts a second workday at 10 PM",
+  "channel": "Founder Tapes",
+  "published": "2026-12-03T15:30:13Z",
+  "minutes": 1
  },
  {
   "ceo": "hassabis",
@@ -1001,26 +985,10 @@
  },
  {
   "ceo": "hassabis",
-  "url": "https://www.youtube.com/watch?v=7PzE4ELkKRU",
-  "title": "Why Demis Hassabis Sold DeepMind to Google #google #deepmind #ai #englishpodcast #learningenglish",
-  "channel": "AI Recess",
-  "published": "2026-11-25T17:10:38Z",
-  "minutes": 3
- },
- {
-  "ceo": "hassabis",
-  "url": "https://www.youtube.com/watch?v=GsWVY6xQ-wo",
-  "title": "Demis Hassabis says AGI by 2030. We checked his claims.",
-  "channel": "Actually Intelligent",
-  "published": "2026-11-20T03:14:46Z",
-  "minutes": 12
- },
- {
-  "ceo": "hassabis",
-  "url": "https://www.youtube.com/watch?v=Lsd3YL_EvK0",
-  "title": "Demis Hassabis on AGI: Inside the Race for Superintelligence",
-  "channel": "Keen On",
-  "published": "2026-11-28T16:45:35Z",
+  "url": "https://www.youtube.com/watch?v=mVk6-EZUn2Y",
+  "title": "Nodirbek is excited to play with Demis Hassabis - Interview",
+  "channel": "ChessBase",
+  "published": "2026-12-02T18:10:07Z",
   "minutes": 2
  }
 ]
