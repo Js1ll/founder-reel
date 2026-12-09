@@ -106,5 +106,17 @@
     "founder": "Sam Altman",
     "title": "Inventing the impossible with the next generation of models",
     "take": "He says the defining trait of upcoming AI models is that, given lots of compute and a data loop, they can invent or discover things that were impossible before, from new chips to sci-fi-level breakthroughs."
+  },
+  {
+    "url": "https://x.com/a16z/status/2130437380851237194",
+    "founder": "Palmer Luckey",
+    "title": "A founder's job is to build the company, not the technology",
+    "take": "The Anduril founder says your job is to hire people who are better than you at everything and build the company around them."
+  },
+  {
+    "url": "https://x.com/a16z/status/2130380713090572647",
+    "founder": "Jeffrey Katzenberg",
+    "title": "AI will grow animation jobs, like CGI did",
+    "take": "The former DreamWorks CEO says AI will 5x the amount of annual animation jobs, the way CGI grew jobs rather than cutting them."
   }
 ]
