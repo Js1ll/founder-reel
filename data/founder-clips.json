@@ -154,5 +154,23 @@
     "founder": "Ben Horowitz",
     "title": "The college course that got him into tech",
     "take": "The a16z co-founder recalls an intro computer science course in the early '80s that convinced him computers would replace everything he owned."
+  },
+  {
+    "url": "https://x.com/davidsenra/status/2132138745126363163",
+    "founder": "Tobi Lütke",
+    "title": "Insufficiently ambitious prompting",
+    "take": "Give AI (and people) a problem to solve, not a narrow task, and you may get results you never imagined."
+  },
+  {
+    "url": "https://x.com/davidsenra/status/2131540696758964248",
+    "founder": "Sam Altman",
+    "title": "OpenAI's first day",
+    "take": "Even OpenAI started with a room full of people asking \"what do we do now?\" — you do what you know and figure it out as you go."
+  },
+  {
+    "url": "https://x.com/davidsenra/status/2132172535567647193",
+    "founder": "DHH",
+    "title": "AI changed how hard he works",
+    "take": "DHH went from believing 40-hour weeks were plenty to 16–20 hour days because building with AI feels like magic."
   }
 ]
